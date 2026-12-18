@@ -1,0 +1,26 @@
+{
+  "name": "Fill and sign PDFs",
+  "short_name": "Sign PDF",
+  "description": "Fill in and sign PDFs on your phone. Everything stays on your device.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#171d1b",
+  "theme_color": "#2146df",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "share_target": {
+    "action": "./share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {"files": [{"name": "pdf", "accept": ["application/pdf", ".pdf"]}]}
+  },
+  "file_handlers": [
+    {"action": "./", "accept": {"application/pdf": [".pdf"]}}
+  ]
+}
